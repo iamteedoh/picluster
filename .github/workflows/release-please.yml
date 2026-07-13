@@ -1,0 +1,28 @@
+---
+## Author: Tito Valentin
+## Name of Program: piCluster Release Automation
+## Date Created: 2026-07-13
+## Description: Creates releases from Conventional Commit history.
+name: release-please
+
+# Merging the generated release PR updates the changelog and version marker,
+# creates a vX.Y.Z tag, and publishes a GitHub Release. The tag push then
+# triggers the existing "Build and Release" workflow, which builds the
+# PyInstaller binaries and attaches them to the release.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: googleapis/release-please-action@v5
+        with:
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json

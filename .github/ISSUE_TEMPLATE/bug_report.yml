@@ -1,0 +1,82 @@
+name: Bug report
+description: Report a reproducible piCluster problem
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not paste SSH private keys,
+        sudo passwords, cluster configuration exports, or private host details.
+
+  - type: input
+    id: version
+    attributes:
+      label: piCluster version
+      description: Provide a release tag or commit SHA (`picluster version`).
+      placeholder: v0.3.42 or 0123456
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - CLI menus or workflows
+        - Ubuntu Server provisioning (image, cloud-init)
+        - Fedora CoreOS provisioning (ignition, installer, firmware)
+        - SSH key management or sync
+        - Connectivity testing
+        - Power management
+        - OLED display support
+        - Device detection, unmount, or eject
+        - CI or release automation
+        - Documentation
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Provisioning machine platform
+      options:
+        - Linux (x86_64)
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant OS, Python, container runtime (Docker/Podman), and target Raspberry Pi / storage details. Redact private details.
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the observed and expected behavior.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Observe ...
+        3. Expected ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant redacted output
+      description: Remove secrets and private infrastructure details before pasting.
+      render: shell
