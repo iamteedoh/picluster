@@ -7,5 +7,6 @@
     ".": {
       "package-name": "picluster"
     }
-  }
+  },
+  "include-component-in-tag": false
 }
