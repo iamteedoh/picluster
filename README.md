@@ -1,9 +1,12 @@
 # piCluster
 
-A CLI tool to automate Raspberry Pi 4 cluster node provisioning with **Fedora CoreOS** or **Ubuntu Server 24.04 LTS**.
+[![CI](https://github.com/iamteedoh/picluster/actions/workflows/ci.yml/badge.svg)](https://github.com/iamteedoh/picluster/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-%E2%9D%A4-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/iamteedoh)
+[![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
-![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)
+A CLI tool to automate Raspberry Pi 4 cluster node provisioning with **Fedora CoreOS** or **Ubuntu Server 24.04 LTS**.
 
 ---
 
