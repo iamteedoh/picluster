@@ -6,6 +6,14 @@
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
+> [!IMPORTANT]
+> **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
+> - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
+> - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/picluster/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
+> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+>
+> Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
 A CLI tool to automate Raspberry Pi 4 cluster node provisioning with **Fedora CoreOS** or **Ubuntu Server 24.04 LTS**.
 
 ---
@@ -1058,14 +1066,11 @@ See [LICENSE](LICENSE) for the full license text.
 
 ## Contributing
 
-Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup,
-the validation suite, and the pull request process:
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Run the validation suite
-5. Submit a pull request
+This project is solo-maintained on a best-effort basis. Bug-fix pull requests
+are accepted only for confirmed issues; propose feature ideas in
+[GitHub Discussions (Ideas)](https://github.com/iamteedoh/picluster/discussions/categories/ideas).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup, the validation suite,
+and the full contribution policy.
 
 ---
 
