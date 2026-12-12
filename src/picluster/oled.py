@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """OLED status display configuration for Ubuntu nodes.
 
 Embeds the piSysStatus script for deployment via cloud-init.
