@@ -7,7 +7,7 @@ name = "picluster"
 version = "0.3.42"
 description = "CLI tool to automate Raspberry Pi 4 cluster node provisioning with Fedora CoreOS or Ubuntu Server"
 requires-python = ">=3.10"
-license = "GPL-3.0-or-later"
+license = "AGPL-3.0-or-later"
 authors = [{ name = "Tito Valentin" }]
 dependencies = [
     "rich>=13.0.0",
